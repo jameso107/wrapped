@@ -12,7 +12,8 @@
       "Bash(git remote *)",
       "Bash(git add *)",
       "Bash(git -c user.name=James -c user.email=james@syzygy.services commit -q -m ' *)",
-      "Bash(git push *)"
+      "Bash(git push *)",
+      "mcp__Claude_Code_Remote__list_repos"
     ]
   }
 }
